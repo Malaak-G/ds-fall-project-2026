@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import plotly.express as px
 
 # Reading in the cleaned CSV file
-df = pd.read_csv(r"C:\Users\Malaak\Downloads\survey_clean_eda.csv")
+df = pd.read_csv("/workspaces/ds-fall-project-2026/data/processed/survey_clean.csv")
 
 st.set_page_config(layout="wide")
 
