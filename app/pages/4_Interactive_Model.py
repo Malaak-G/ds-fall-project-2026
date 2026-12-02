@@ -28,7 +28,7 @@ st.divider()
 
 model = joblib.load("models/model_b_logreg.joblib")
 
-with open("/workspaces/ds-fall-project-2026/models/model_b_logreg.json", "r") as file:
+with open("models/model_b_logreg.json", "r") as file:
     metadata = json.load(file)
 
 age = st.number_input("Age", min_value=18, max_value=72)
