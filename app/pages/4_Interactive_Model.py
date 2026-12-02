@@ -26,7 +26,7 @@ st.caption("This model is intended for educational exploration, not individual a
 
 st.divider()
 
-model = joblib.load("/workspaces/ds-fall-project-2026/models/model_b_logreg.joblib")
+model = joblib.load("models/model_b_logreg.joblib")
 
 with open("/workspaces/ds-fall-project-2026/models/model_b_logreg.json", "r") as file:
     metadata = json.load(file)
