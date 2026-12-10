@@ -47,10 +47,10 @@ st.caption("This model is intended for educational exploration, not individual a
 st.divider()
 
 from pathlib import Path
-ROOT = Path(__file__).resolve().parent.parent
-model = joblib.load(ROOT / "model_b_logreg.joblib")
+ROOT = Path(__file__).resolve().parents[2]
+model = joblib.load(ROOT / "models" / "model_b_logreg.joblib")
 
-with open(ROOT / "model_b_logreg.json", "r") as file:
+with open(ROOT / "models" / "model_b_logreg.json", "r") as f:
     metadata = json.load(file)
 
 with st.form("prediction_survey"):
