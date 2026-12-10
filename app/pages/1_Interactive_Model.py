@@ -51,7 +51,7 @@ ROOT = Path(__file__).resolve().parents[2]
 model = joblib.load(ROOT / "models" / "model_b_logreg.joblib")
 
 with open(ROOT / "models" / "model_b_logreg.json", "r") as f:
-    metadata = json.load(file)
+    metadata = json.load(f)
 
 with st.form("prediction_survey"):
     left, right = st.columns(2)
