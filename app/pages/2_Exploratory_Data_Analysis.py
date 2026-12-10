@@ -8,7 +8,7 @@ from sidebar import style_sidebar
 
 # Reading in the cleaned CSV file
 ROOT = Path(__file__).resolve().parents[2]
-df = pd.read_csv(ROOT / "data" / "survey_clean.csv")
+df = pd.read_csv(ROOT / "data" / "processed" / "survey_clean.csv")
 
 st.set_page_config(layout="wide")
 
