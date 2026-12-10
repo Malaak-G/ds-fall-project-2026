@@ -69,7 +69,7 @@ html('''<div class="hero"><svg class="hero-wave" viewBox="0 0 500 260" preserveA
 
 # Prefer the portable project path; allow the original local Downloads location.
 rate = None
-for data_path in [Path(__file__).resolve().parent / 'survey_clean_eda.csv', Path.home() / 'Downloads' / 'survey_clean_eda.csv']:
+for data_path in [Path(__file__).resolve().parents[1] / "data" / "processed" / "survey_clean.csv"]:
     if data_path.is_file():
         try:
             survey = pd.read_csv(data_path)
