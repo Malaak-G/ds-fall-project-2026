@@ -101,8 +101,8 @@ with right:
 st.header('Explore the Dashboard')
 items = [
     ('model','Interactive Model','Explore estimated treatment-seeking probabilities with a short questionnaire.','#A0FFCA','#355a62','1_Interactive_Model.py','Take the Survey →'),
-    ('bars','Exploratory Analysis','Explore respondent demographics and treatment-seeking patterns.','#FF9DCD','#69435f','2_Exploratory_Analysis.py','Explore →'),
-    ('network','Statistical Analysis','Examine the strength and significance of associations.','#C7BFFF','#50416e','3_Statistical_Analysis.py','Explore →'),
+    ('bars','Exploratory Analysis','Explore respondent demographics and treatment-seeking patterns.','#FF9DCD','#69435f','2_Exploratory_Data_Analysis.py','Explore →'),
+    ('network','Statistical Analysis','Examine the strength and significance of associations.','#C7BFFF','#50416e','3_Statistical_Performance.py','Explore →'),
     ('layers','Model Performance','Compare classification algorithms and important features.','#64D9F4','#355777','4_Model_Performance.py','Explore →'),
 ]
 for col,item in zip(st.columns(4),items):
