@@ -84,7 +84,7 @@ for i in range(50):
     color = ('#A0FFCA' if i < round(rate * 50) else '#FF9DCD') if rate is not None else ['#64D9F4','#AAA0FF','#FF9DCD','#A0FFCA'][i % 4]
     x, y = 15 + (i % 10)*30, 5 + (i // 10)*38
     people.append(f'<g transform="translate({x},{y})" fill="{color}"><circle cy="5" r="4.5"/><rect x="-5" y="11" width="10" height="15" rx="3"/><rect x="-9" y="12" width="3" height="14" rx="1.5"/><rect x="6" y="12" width="3" height="14" rx="1.5"/><rect x="-5" y="23" width="4" height="12" rx="2"/><rect x="1" y="23" width="4" height="12" rx="2"/></g>')
-rate_text = f'<strong>{rate:.1%}</strong><p>of respondents reported seeking mental health treatment.</p>' if rate is not None else '<strong>1,259</strong><p>Survey respondents</p><div class="small">Illustrative pictograms</div>'
+rate_text = f'<strong>{rate:.1%}</strong><p>of respondents reported seeking mental health treatment.</p>' if rate is not None else '<strong>1,259</strong><p>Survey respondents</p>'
 left, right = st.columns([2, 1], vertical_alignment="center")
 with left:
     html(f'<div class="glass pictogram"><div class="people"><svg viewBox="0 0 300 195" width="100%" role="img" aria-label="Survey respondent pictograms">{"".join(people)}</svg></div><div class="rate">{rate_text}</div></div>')
