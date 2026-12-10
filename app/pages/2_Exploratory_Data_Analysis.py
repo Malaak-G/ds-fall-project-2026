@@ -7,7 +7,8 @@ import plotly.express as px
 from sidebar import style_sidebar
 
 # Reading in the cleaned CSV file
-df = pd.read_csv("data/survey_clean.csv")
+ROOT = Path(__file__).resolve().parents[2]
+df = pd.read_csv(ROOT / "data" / "survey_clean.csv")
 
 st.set_page_config(layout="wide")
 
