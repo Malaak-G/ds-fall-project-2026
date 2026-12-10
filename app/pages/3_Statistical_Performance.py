@@ -138,7 +138,7 @@ st.write("This analysis examines the relationships between workplace characteris
 # Creating and displaying the heatmap (borrowed from "02_exploratory_data_analysis.ipynb")
 
 ROOT = Path(__file__).resolve().parents[2]
-df = pd.read_csv(ROOT / "data" / "survey_clean.csv")
+df = pd.read_csv(ROOT / "data" / "processed" / "survey_clean.csv")
 
 workplace_cols = [
     "benefits",
